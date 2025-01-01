@@ -59,3 +59,4 @@
 2025-10-02 10:30:15 fix permission issue
 2025-04-20 13:14:58 improve security
 2025-01-25 10:11:42 fix UI alignment
+2025-01-01 08:18:49 add unit tests
