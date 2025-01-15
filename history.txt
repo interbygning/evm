@@ -61,3 +61,4 @@
 2025-01-25 10:11:42 fix UI alignment
 2025-01-01 08:18:49 add unit tests
 2025-03-17 20:48:33 update roadmap
+2025-01-15 20:20:26 update configs for prod
